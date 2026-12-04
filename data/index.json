@@ -1,32 +1,32 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1796359245,
+  "updated": 1796360474,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
-      "items": 11121,
-      "with_lines": 7386,
-      "ts": 1796359253,
+      "items": 11125,
+      "with_lines": 7617,
+      "ts": 1796360481,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
-          "items": 5332,
-          "with_lines": 2728,
+          "items": 5333,
+          "with_lines": 2841,
           "file": "ddys/movie.json"
         },
         "series": {
           "name": "剧集",
           "items": 4228,
-          "with_lines": 3152,
+          "with_lines": 3267,
           "file": "ddys/series.json"
         },
         "anime": {
           "name": "动漫",
-          "items": 1282,
-          "with_lines": 1238,
+          "items": 1285,
+          "with_lines": 1241,
           "file": "ddys/anime.json"
         },
         "variety": {
@@ -42,7 +42,7 @@
       "cats": 7,
       "items": 22534,
       "with_lines": 22204,
-      "ts": 1796359560,
+      "ts": 1796360792,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -95,7 +95,7 @@
       "cats": 5,
       "items": 13105,
       "with_lines": 9613,
-      "ts": 1796359732,
+      "ts": 1796361020,
       "ok": true,
       "last_error": "",
       "cats_meta": {
