@@ -1,26 +1,26 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1796356870,
+  "updated": 1796359245,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
       "items": 11121,
-      "with_lines": 6935,
-      "ts": 1796356876,
+      "with_lines": 7386,
+      "ts": 1796359253,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
           "items": 5332,
-          "with_lines": 2510,
+          "with_lines": 2728,
           "file": "ddys/movie.json"
         },
         "series": {
           "name": "剧集",
           "items": 4228,
-          "with_lines": 2919,
+          "with_lines": 3152,
           "file": "ddys/series.json"
         },
         "anime": {
@@ -40,9 +40,9 @@
     "hjzhencai": {
       "name": "花卷影视",
       "cats": 7,
-      "items": 22532,
-      "with_lines": 22202,
-      "ts": 1796357205,
+      "items": 22534,
+      "with_lines": 22204,
+      "ts": 1796359560,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -72,8 +72,8 @@
         },
         "23": {
           "name": "花卷AI短剧",
-          "items": 7300,
-          "with_lines": 7300,
+          "items": 7301,
+          "with_lines": 7301,
           "file": "hjzhencai/23.json"
         },
         "21": {
@@ -84,8 +84,8 @@
         },
         "24": {
           "name": "4K原盘",
-          "items": 1078,
-          "with_lines": 1078,
+          "items": 1079,
+          "with_lines": 1079,
           "file": "hjzhencai/24.json"
         }
       }
@@ -94,15 +94,15 @@
       "name": "LIBVIO",
       "cats": 5,
       "items": 13105,
-      "with_lines": 9500,
-      "ts": 1796357491,
+      "with_lines": 9613,
+      "ts": 1796359732,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "1": {
           "name": "电影",
           "items": 3208,
-          "with_lines": 2456,
+          "with_lines": 2569,
           "file": "libvio/1.json"
         },
         "2": {
