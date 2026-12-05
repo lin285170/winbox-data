@@ -1,20 +1,20 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1796444451,
+  "updated": 1796445639,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
-      "items": 11158,
-      "with_lines": 7649,
-      "ts": 1796444456,
+      "items": 11145,
+      "with_lines": 7637,
+      "ts": 1796445644,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
-          "items": 5346,
-          "with_lines": 2853,
+          "items": 5333,
+          "with_lines": 2841,
           "file": "ddys/movie.json"
         },
         "series": {
@@ -42,7 +42,7 @@
       "cats": 7,
       "items": 22565,
       "with_lines": 22235,
-      "ts": 1796444775,
+      "ts": 1796445963,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -95,7 +95,7 @@
       "cats": 5,
       "items": 13107,
       "with_lines": 9615,
-      "ts": 1796445017,
+      "ts": 1796446149,
       "ok": true,
       "last_error": "",
       "cats_meta": {
