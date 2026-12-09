@@ -1,38 +1,38 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1796706071,
+  "updated": 1796791245,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
-      "items": 11252,
-      "with_lines": 7740,
-      "ts": 1796706078,
+      "items": 11187,
+      "with_lines": 7678,
+      "ts": 1796791250,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
-          "items": 5403,
-          "with_lines": 2907,
+          "items": 5333,
+          "with_lines": 2841,
           "file": "ddys/movie.json"
         },
         "series": {
           "name": "剧集",
-          "items": 4259,
-          "with_lines": 3298,
+          "items": 4258,
+          "with_lines": 3297,
           "file": "ddys/series.json"
         },
         "anime": {
           "name": "动漫",
-          "items": 1307,
-          "with_lines": 1263,
+          "items": 1310,
+          "with_lines": 1266,
           "file": "ddys/anime.json"
         },
         "variety": {
           "name": "综艺",
-          "items": 283,
-          "with_lines": 272,
+          "items": 286,
+          "with_lines": 274,
           "file": "ddys/variety.json"
         }
       }
@@ -40,9 +40,9 @@
     "hjzhencai": {
       "name": "花卷影视",
       "cats": 7,
-      "items": 22650,
-      "with_lines": 22320,
-      "ts": 1796706421,
+      "items": 22651,
+      "with_lines": 22321,
+      "ts": 1796791603,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -54,20 +54,20 @@
         },
         "1": {
           "name": "花卷电影",
-          "items": 6496,
-          "with_lines": 6384,
+          "items": 6497,
+          "with_lines": 6385,
           "file": "hjzhencai/1.json"
         },
         "2": {
           "name": "花卷剧集",
-          "items": 5696,
-          "with_lines": 5488,
+          "items": 5697,
+          "with_lines": 5489,
           "file": "hjzhencai/2.json"
         },
         "3": {
           "name": "花卷动漫",
-          "items": 495,
-          "with_lines": 486,
+          "items": 494,
+          "with_lines": 485,
           "file": "hjzhencai/3.json"
         },
         "23": {
@@ -93,22 +93,22 @@
     "libvio": {
       "name": "LIBVIO",
       "cats": 5,
-      "items": 13115,
-      "with_lines": 9623,
-      "ts": 1796706596,
+      "items": 13120,
+      "with_lines": 9628,
+      "ts": 1796791791,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "1": {
           "name": "电影",
-          "items": 3208,
-          "with_lines": 2569,
+          "items": 3209,
+          "with_lines": 2570,
           "file": "libvio/1.json"
         },
         "2": {
           "name": "连续剧",
-          "items": 4539,
-          "with_lines": 3227,
+          "items": 4541,
+          "with_lines": 3229,
           "file": "libvio/2.json"
         },
         "4": {
@@ -119,14 +119,14 @@
         },
         "15": {
           "name": "综艺",
-          "items": 1639,
-          "with_lines": 1256,
+          "items": 1640,
+          "with_lines": 1257,
           "file": "libvio/15.json"
         },
         "16": {
           "name": "纪录片",
-          "items": 2574,
-          "with_lines": 1768,
+          "items": 2575,
+          "with_lines": 1769,
           "file": "libvio/16.json"
         }
       }
