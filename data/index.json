@@ -1,32 +1,32 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1796792473,
+  "updated": 1796875236,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
-      "items": 11259,
-      "with_lines": 7746,
-      "ts": 1796792479,
+      "items": 11272,
+      "with_lines": 7756,
+      "ts": 1796875242,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
           "items": 5404,
-          "with_lines": 2908,
+          "with_lines": 2905,
           "file": "ddys/movie.json"
         },
         "series": {
           "name": "剧集",
-          "items": 4259,
-          "with_lines": 3298,
+          "items": 4266,
+          "with_lines": 3305,
           "file": "ddys/series.json"
         },
         "anime": {
           "name": "动漫",
-          "items": 1310,
-          "with_lines": 1266,
+          "items": 1316,
+          "with_lines": 1272,
           "file": "ddys/anime.json"
         },
         "variety": {
@@ -40,9 +40,9 @@
     "hjzhencai": {
       "name": "花卷影视",
       "cats": 7,
-      "items": 22651,
-      "with_lines": 22321,
-      "ts": 1796792840,
+      "items": 22661,
+      "with_lines": 22331,
+      "ts": 1796875600,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -54,14 +54,14 @@
         },
         "1": {
           "name": "花卷电影",
-          "items": 6497,
-          "with_lines": 6385,
+          "items": 6499,
+          "with_lines": 6387,
           "file": "hjzhencai/1.json"
         },
         "2": {
           "name": "花卷剧集",
-          "items": 5697,
-          "with_lines": 5489,
+          "items": 5701,
+          "with_lines": 5493,
           "file": "hjzhencai/2.json"
         },
         "3": {
@@ -72,20 +72,20 @@
         },
         "23": {
           "name": "花卷AI短剧",
-          "items": 7347,
-          "with_lines": 7347,
+          "items": 7348,
+          "with_lines": 7348,
           "file": "hjzhencai/23.json"
         },
         "21": {
           "name": "花卷综艺",
-          "items": 363,
-          "with_lines": 362,
+          "items": 365,
+          "with_lines": 364,
           "file": "hjzhencai/21.json"
         },
         "24": {
           "name": "4K原盘",
-          "items": 1125,
-          "with_lines": 1125,
+          "items": 1126,
+          "with_lines": 1126,
           "file": "hjzhencai/24.json"
         }
       }
@@ -95,7 +95,7 @@
       "cats": 5,
       "items": 13120,
       "with_lines": 9628,
-      "ts": 1796793078,
+      "ts": 1796875734,
       "ok": true,
       "last_error": "",
       "cats_meta": {
