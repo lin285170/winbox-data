@@ -1,26 +1,26 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1796962868,
+  "updated": 1796964067,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
-      "items": 11279,
-      "with_lines": 7756,
-      "ts": 1796962874,
+      "items": 11206,
+      "with_lines": 7696,
+      "ts": 1796964073,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
-          "items": 5405,
-          "with_lines": 2900,
+          "items": 5333,
+          "with_lines": 2841,
           "file": "ddys/movie.json"
         },
         "series": {
           "name": "剧集",
-          "items": 4269,
-          "with_lines": 3307,
+          "items": 4268,
+          "with_lines": 3306,
           "file": "ddys/series.json"
         },
         "anime": {
@@ -40,9 +40,9 @@
     "hjzhencai": {
       "name": "花卷影视",
       "cats": 7,
-      "items": 22661,
-      "with_lines": 22331,
-      "ts": 1796963236,
+      "items": 22663,
+      "with_lines": 22333,
+      "ts": 1796964433,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -66,8 +66,8 @@
         },
         "3": {
           "name": "花卷动漫",
-          "items": 494,
-          "with_lines": 485,
+          "items": 496,
+          "with_lines": 487,
           "file": "hjzhencai/3.json"
         },
         "23": {
@@ -95,7 +95,7 @@
       "cats": 5,
       "items": 13120,
       "with_lines": 9628,
-      "ts": 1796963479,
+      "ts": 1796964690,
       "ok": true,
       "last_error": "",
       "cats_meta": {
