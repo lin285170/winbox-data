@@ -1,38 +1,38 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1797050467,
+  "updated": 1797134437,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
-      "items": 11284,
-      "with_lines": 7762,
-      "ts": 1797050473,
+      "items": 11292,
+      "with_lines": 7768,
+      "ts": 1797134443,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
-          "items": 5404,
-          "with_lines": 2899,
+          "items": 5403,
+          "with_lines": 2896,
           "file": "ddys/movie.json"
         },
         "series": {
           "name": "剧集",
-          "items": 4269,
-          "with_lines": 3308,
+          "items": 4273,
+          "with_lines": 3312,
           "file": "ddys/series.json"
         },
         "anime": {
           "name": "动漫",
-          "items": 1323,
-          "with_lines": 1279,
+          "items": 1327,
+          "with_lines": 1283,
           "file": "ddys/anime.json"
         },
         "variety": {
           "name": "综艺",
-          "items": 288,
-          "with_lines": 276,
+          "items": 289,
+          "with_lines": 277,
           "file": "ddys/variety.json"
         }
       }
@@ -40,9 +40,9 @@
     "hjzhencai": {
       "name": "花卷影视",
       "cats": 7,
-      "items": 22670,
-      "with_lines": 22340,
-      "ts": 1797050843,
+      "items": 22675,
+      "with_lines": 22345,
+      "ts": 1797134820,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -60,8 +60,8 @@
         },
         "2": {
           "name": "花卷剧集",
-          "items": 5708,
-          "with_lines": 5500,
+          "items": 5707,
+          "with_lines": 5499,
           "file": "hjzhencai/2.json"
         },
         "3": {
@@ -72,8 +72,8 @@
         },
         "23": {
           "name": "花卷AI短剧",
-          "items": 7344,
-          "with_lines": 7344,
+          "items": 7347,
+          "with_lines": 7347,
           "file": "hjzhencai/23.json"
         },
         "21": {
@@ -84,8 +84,8 @@
         },
         "24": {
           "name": "4K原盘",
-          "items": 1122,
-          "with_lines": 1122,
+          "items": 1125,
+          "with_lines": 1125,
           "file": "hjzhencai/24.json"
         }
       }
@@ -95,7 +95,7 @@
       "cats": 5,
       "items": 13124,
       "with_lines": 9632,
-      "ts": 1797051023,
+      "ts": 1797135037,
       "ok": true,
       "last_error": "",
       "cats_meta": {
