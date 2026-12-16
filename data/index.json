@@ -1,38 +1,38 @@
 {
   "schema": "winbox.site/2",
-  "updated": 1797395026,
+  "updated": 1797396355,
   "sites": {
     "ddys": {
       "name": "低端影视",
       "cats": 4,
-      "items": 11456,
-      "with_lines": 10504,
-      "ts": 1797395027,
+      "items": 11272,
+      "with_lines": 10298,
+      "ts": 1797396355,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "movie": {
           "name": "电影",
           "items": 5516,
-          "with_lines": 4753,
+          "with_lines": 4721,
           "file": "ddys/movie.json"
         },
         "series": {
           "name": "剧集",
-          "items": 4322,
-          "with_lines": 4190,
+          "items": 4265,
+          "with_lines": 4134,
           "file": "ddys/series.json"
         },
         "anime": {
           "name": "动漫",
-          "items": 1324,
-          "with_lines": 1279,
+          "items": 1261,
+          "with_lines": 1218,
           "file": "ddys/anime.json"
         },
         "variety": {
           "name": "综艺",
-          "items": 294,
-          "with_lines": 282,
+          "items": 230,
+          "with_lines": 225,
           "file": "ddys/variety.json"
         }
       }
@@ -42,7 +42,7 @@
       "cats": 7,
       "items": 23243,
       "with_lines": 22254,
-      "ts": 1797395626,
+      "ts": 1797396944,
       "ok": true,
       "last_error": "",
       "cats_meta": {
@@ -94,39 +94,39 @@
       "name": "LIBVIO",
       "cats": 5,
       "items": 13118,
-      "with_lines": 9728,
-      "ts": 1797396041,
+      "with_lines": 9589,
+      "ts": 1797397347,
       "ok": true,
       "last_error": "",
       "cats_meta": {
         "1": {
           "name": "电影",
           "items": 3209,
-          "with_lines": 2556,
+          "with_lines": 2532,
           "file": "libvio/1.json"
         },
         "2": {
           "name": "连续剧",
           "items": 4538,
-          "with_lines": 3241,
+          "with_lines": 3217,
           "file": "libvio/2.json"
         },
         "4": {
           "name": "动漫",
           "items": 1155,
-          "with_lines": 833,
+          "with_lines": 807,
           "file": "libvio/4.json"
         },
         "15": {
           "name": "综艺",
           "items": 1640,
-          "with_lines": 1291,
+          "with_lines": 1253,
           "file": "libvio/15.json"
         },
         "16": {
           "name": "纪录片",
           "items": 2576,
-          "with_lines": 1807,
+          "with_lines": 1780,
           "file": "libvio/16.json"
         }
       }
